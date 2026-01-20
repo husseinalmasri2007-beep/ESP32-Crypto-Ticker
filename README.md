@@ -1,3 +1,4 @@
+![IMG_8009-ezgif com-video-to-gif-converter (1)](https://github.com/user-attachments/assets/28d9a369-7d4b-46fd-b5b4-05251022d0fa)
 # ESP32 WiFi Crypto Ticker 📈
 
 A dedicated hardware IoT device that tracks live cryptocurrency prices via the CoinGecko API using an ESP32, I2C LCD, and Keypad interface.
