@@ -1,4 +1,3 @@
-![IMG_8009-ezgif com-video-to-gif-converter (1)](https://github.com/user-attachments/assets/28d9a369-7d4b-46fd-b5b4-05251022d0fa)
 # ESP32 WiFi Crypto Ticker 📈
 
 A dedicated hardware IoT device that tracks live cryptocurrency prices via the CoinGecko API using an ESP32, I2C LCD, and Keypad interface.
@@ -29,9 +28,6 @@ The ESP32 `HTTPClient` initially failed to connect to the CoinGecko API (`https:
 * `Keypad` - Matrix input driver
 
 ## 📸 Demo
-![My Project Demo](demo.gif)
+![My Project Demo](https://github.com/user-attachments/assets/28d9a369-7d4b-46fd-b5b4-05251022d0fa)
 
-## 🔮 Future Roadmap
-* [ ] Migration from Super-Loop to **FreeRTOS** tasks.
-* [ ] Designing a custom PCB shield in **KiCad** to replace the breadboard.
-* [ ] Integration with **ROS2** for physical sentiment gauges.
+
