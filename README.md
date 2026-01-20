@@ -16,9 +16,9 @@ A dedicated hardware IoT device that tracks live cryptocurrency prices via the C
 * **Connectivity:** WiFi (2.4GHz)
 
 ## 🔧 Engineering Challenges & Solutions
-**The SSL/TLS Handshake:**
-The ESP32 `HTTPClient` initially failed to connect to the CoinGecko API (`https://`) due to missing root certificates.
-* **Solution:** Configured `WiFiClientSecure` with `setInsecure()` to allow the ESP32 to bypass strict chain verification for this specific non-critical data stream, ensuring reliable connection without manual certificate management.
+**Parsing Web Data on Embedded Systems:**
+The CoinGecko API returns raw JSON data, which can be memory-intensive for a microcontroller to process compared to a desktop computer.
+* **Solution:** Implemented the `ArduinoJson` library to efficiently deserialize the HTTP payload. The code specifically targets and extracts only the floating-point `usd` price data, discarding the unused JSON overhead to optimize the ESP32's stack memory usage.
 
 ## 📦 Libraries Used
 * `WiFi.h` - Network connectivity
